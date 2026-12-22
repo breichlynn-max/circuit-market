@@ -1,5 +1,14 @@
 # Circuit Market
 An advanced PHP/MySQL electronics marketplace modernization of the 2024 Park Innovation electronics shop. Includes the original 4 products plus 16 branded demo listings with illustrative AI-generated studio photography.
+## Live Demo
+
+[Launch Circuit Market](https://circuit-market-demo-lynn.creativemap64.chatgpt.site)
+
+Explore the interactive storefront, product filtering,
+wishlist, product comparison, cart and simulated checkout.
+
+The hosted demo runs in the browser. The full PHP/MySQL
+implementation is available in this repository.
 
 ## Install or upgrade
 Read **README-FIRST.txt**. Existing XAMPP users import **database/upgrade.sql** into their existing circuit_shop database after backing it up. Fresh installs import setup.sql then upgrade.sql. This upgrade keeps existing IDs, catalog rows, admin credentials and order records.
