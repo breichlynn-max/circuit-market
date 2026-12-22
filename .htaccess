@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(config(\.local)?|app|view|create-admin)\.php$">
+    Require all denied
+</FilesMatch>
