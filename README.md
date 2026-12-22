@@ -2,7 +2,7 @@
 An advanced PHP/MySQL electronics marketplace modernization of the 2024 Park Innovation electronics shop. Includes the original 4 products plus 16 branded demo listings with illustrative AI-generated studio photography.
 ## Live Demo
 
-[Launch Circuit Market](https://circuit-market-demo-lynn.creativemap64.chatgpt.site)
+[Launch Circuit Market](https://breichlynn-max.github.io/circuit-market/)
 
 Explore the interactive storefront, product filtering,
 wishlist, product comparison, cart and simulated checkout.
